@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>AddBasket_Negatif</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>722d3f8d-e640-4c7f-b4f0-b4ef0ba6251b</testCaseGuid>
+</TestCaseEntity>

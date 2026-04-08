@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ViewProduct(Salah melihat view product)_Negatif</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>beddcb7a-bd0e-43a6-babf-f7a99ba950c9</testCaseGuid>
+</TestCaseEntity>
